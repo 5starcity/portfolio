@@ -13,7 +13,7 @@ export default function Contact() {
             </p>
             <div className={styles.links}>
               <a href="mailto:jima@j5.dev" className={styles.emailLink}>
-                jima@j5.dev ↗
+                davidamejima@gmail.com ↗
               </a>
             </div>
           </div>
